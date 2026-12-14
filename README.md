@@ -24,7 +24,7 @@ Tidak mendukung Bedrock Edition.
 
 1. Pasang Fabric Loader untuk 26.3.
 2. Masukkan Sodium dan Iris ke folder `mods`.
-3. Unduh `ShaderGue.zip` dan masukkan ke folder `shaderpacks` (jangan diekstrak).
+3. Unduh `shaders.zip` dan masukkan ke folder `shaderpacks` (jangan diekstrak).
 4. Di game, buka **Options → Video Settings → Shader Packs**, lalu pilih `ShaderGue`.
 
 ## Pengaturan
