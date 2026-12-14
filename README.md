@@ -53,4 +53,5 @@ shaders/
 - Dasar air kemungkinan terlihat gelap karena air ikut menghasilkan bayangan.
 - Sebagian tanaman, termasuk yang tinggi dua blok, belum bergoyang.
 - Iris 1.12.x menambahkan dukungan Vulkan. Kalau shader gagal dimuat, coba ganti **Graphics API** ke **OpenGL**.
- ![foto](Screenshoot(117)png)
+ <img width="1920" height="1080" alt="Screenshot (117)" src="https://github.com/user-attachments/assets/3a6567a4-f972-4b19-bdd0-312c629a7889" />
+
