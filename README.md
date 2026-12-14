@@ -1,8 +1,4 @@
-# ShaderGue
-
-Shader pack ringan dan sederhana untuk Minecraft Java Edition, memakai format shader pack Iris/OptiFine.
-
-> **Status:** versi awal. Sintaks shader sudah dicek compile di browser (WebGL, dengan penyesuaian), tetapi **belum dites di dalam game**.
+# SHADER MC JAVA 26.3 
 
 ## Fitur
 
@@ -57,7 +53,3 @@ shaders/
 - Dasar air kemungkinan terlihat gelap karena air ikut menghasilkan bayangan.
 - Sebagian tanaman, termasuk yang tinggi dua blok, belum bergoyang.
 - Iris 1.12.x menambahkan dukungan Vulkan. Kalau shader gagal dimuat, coba ganti **Graphics API** ke **OpenGL**.
-
-## Melaporkan bug
-
-Buka issue dan sertakan versi Minecraft, Iris, dan Sodium, kartu grafis, screenshot, serta `logs/latest.log`.
